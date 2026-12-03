@@ -1,0 +1,3 @@
+Modelo,Config,accuracy,precision,recall,f1,roc_auc
+Bosque aleatorio,"max_depth=None, min_samples_leaf=5, n_estimators=100",0.8620745806871845,0.9424675756568008,0.8078677309007982,0.8699923254029164,0.9318999467767451
+Referencia (clase mayoritaria),-,0.5712424686533137,0.5712424686533137,1.0,0.7271219815524925,0.5
